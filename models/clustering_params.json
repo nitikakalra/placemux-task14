@@ -1,0 +1,13 @@
+{
+    "selected_features": [
+        "Age",
+        "Fare",
+        "Pclass",
+        "SibSp",
+        "Parch"
+    ],
+    "scaling_method": "StandardScaler",
+    "pca_components": 2,
+    "best_k": 5,
+    "best_silhouette_score": 0.4289490599932091
+}
